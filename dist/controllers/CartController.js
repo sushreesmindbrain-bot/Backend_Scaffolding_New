@@ -87,7 +87,9 @@ const deleteCart = async (req, res) => {
     // Get cartId from query params
     const cartId = Number(req.query.cartId);
     if (!cartId || isNaN(cartId)) {
-        return res.status(400).json({ error: "cartId is required and must be a number" });
+        return res
+            .status(400)
+            .json({ error: "cartId is required and must be a number" });
     }
     try {
         const deletedCart = await CartService.deleteCart(cartId);

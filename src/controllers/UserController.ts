@@ -4,7 +4,7 @@ import * as userService from "../services/UserService";
 export const signup = async (
   req: Request,
   res: Response,
-  next: NextFunction
+  next: NextFunction,
 ): Promise<void> => {
   try {
     const user = await userService.signup(req.body);
@@ -21,7 +21,7 @@ export const signup = async (
 export const login = async (
   req: Request,
   res: Response,
-  next: NextFunction
+  next: NextFunction,
 ): Promise<void> => {
   try {
     const { phone } = req.body;
@@ -44,7 +44,7 @@ export const login = async (
 export const verifyOtp = async (
   req: Request,
   res: Response,
-  next: NextFunction
+  next: NextFunction,
 ): Promise<void> => {
   try {
     const { phone, otp } = req.body;

@@ -25,8 +25,7 @@ const createProduct = async (data) => {
 };
 exports.createProduct = createProduct;
 // UPDATE PRODUCT
-const updateProduct = async (product_id, // <-- updated
-data) => {
+const updateProduct = async (product_id, data) => {
     return prisma_client_1.default.product.update({
         where: { product_id },
         data,

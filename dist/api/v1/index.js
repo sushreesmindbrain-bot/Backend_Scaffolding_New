@@ -9,11 +9,13 @@ const auth_1 = __importDefault(require("./auth"));
 const user_1 = __importDefault(require("./user"));
 const cartRouter_1 = __importDefault(require("../v1/cartRouter"));
 const productRouter_1 = __importDefault(require("../v1/productRouter"));
+const OrderRouter_1 = __importDefault(require("../v1/OrderRouter"));
 const v1 = express_1.default.Router();
 v1.use("/health", health_1.default);
 v1.use("/auth", auth_1.default);
 v1.use("/users", user_1.default);
 v1.use("/cart", cartRouter_1.default);
 v1.use("/products", productRouter_1.default);
+v1.use("/orders", OrderRouter_1.default);
 exports.default = v1;
 //# sourceMappingURL=index.js.map

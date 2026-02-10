@@ -22,7 +22,7 @@ export const createProduct = async (data: Prisma.ProductCreateInput) => {
 
 // UPDATE PRODUCT
 export const updateProduct = async (
-  product_id: number, // <-- updated
+  product_id: number,
   data: Prisma.ProductUpdateInput,
 ) => {
   return prisma.product.update({
